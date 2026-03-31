@@ -1,0 +1,49 @@
+[0m17:33:38.333499 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11404fad0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1152a5f10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1152a5c40>]}
+
+
+============================== 17:33:38.337961 | 62429cb6-c3b6-4540-ba34-8f831a8f36a9 ==============================
+[0m17:33:38.337961 [info ] [MainThread]: Running with dbt=1.11.7
+[0m17:33:38.338223 [debug] [MainThread]: running dbt with arguments {'use_colors': 'True', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'version_check': 'True', 'partial_parse': 'True', 'debug': 'False', 'cache_selected_only': 'False', 'log_cache_events': 'False', 'log_format': 'default', 'log_path': 'logs', 'empty': 'None', 'profiles_dir': '/Users/winny/.dbt', 'use_experimental_parser': 'False', 'warn_error': 'None', 'quiet': 'False', 'invocation_command': 'dbt init food_analytics', 'printer_width': '80', 'target_path': 'None', 'static_parser': 'True', 'fail_fast': 'False', 'no_print': 'None', 'introspect': 'True'}
+[0m17:33:38.341946 [info ] [MainThread]: Creating dbt configuration folder at /Users/winny/.dbt
+[0m17:33:38.342439 [debug] [MainThread]: Starter project path: /Users/winny/.local/pipx/venvs/dbt-core/lib/python3.12/site-packages/dbt/include/starter_project
+[0m17:33:38.344405 [info ] [MainThread]: 
+Your new dbt project "food_analytics" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m17:33:38.344526 [info ] [MainThread]: Setting up your profile.
+[0m17:33:38.344894 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No adapters available. Learn how to install an adapter by going to https://docs.getdbt.com/docs/connect-adapters#install-using-the-cli
+[0m17:33:38.782100 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": false, "command_wall_clock_time": 0.48702246, "process_in_blocks": "0", "process_kernel_time": 0.174132, "process_mem_max_rss": "117211136", "process_out_blocks": "0", "process_user_time": 0.878113}
+[0m17:33:38.783700 [debug] [MainThread]: Command `dbt init` failed at 17:33:38.783465 after 0.49 seconds
+[0m17:33:38.784644 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1152a5d90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1150a9790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1150a9940>]}
+[0m17:33:38.785505 [debug] [MainThread]: Flushing usage events
+[0m17:33:39.996791 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:39:52.306321 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1052a55e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1055d3260>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1055d2ff0>]}
+
+
+============================== 17:39:52.308578 | 9bff003e-df8e-4269-9902-c960a317460c ==============================
+[0m17:39:52.308578 [info ] [MainThread]: Running with dbt=1.11.7
+[0m17:39:52.308813 [debug] [MainThread]: running dbt with arguments {'empty': 'False', 'use_colors': 'True', 'introspect': 'True', 'printer_width': '80', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'logs', 'quiet': 'False', 'target_path': 'None', 'warn_error': 'None', 'indirect_selection': 'eager', 'debug': 'False', 'version_check': 'True', 'log_cache_events': 'False', 'profiles_dir': '/Users/winny/.dbt', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'cache_selected_only': 'False', 'no_print': 'None', 'write_json': 'True', 'partial_parse': 'True', 'log_format': 'default', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False'}
+[0m17:39:52.309055 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /Users/winny/Desktop/MyProjects/defoodproject/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m17:39:52.310167 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.029149376, "process_in_blocks": "0", "process_kernel_time": 0.097123, "process_mem_max_rss": "106905600", "process_out_blocks": "0", "process_user_time": 0.479804}
+[0m17:39:52.310378 [debug] [MainThread]: Command `dbt run` failed at 17:39:52.310339 after 0.03 seconds
+[0m17:39:52.310501 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1053fd1c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10556f560>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10548f680>]}
+[0m17:39:52.310618 [debug] [MainThread]: Flushing usage events
+[0m17:39:53.285219 [debug] [MainThread]: An error was encountered while trying to flush usage events

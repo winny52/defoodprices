@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: public
+    database: food_prices_db
+    schema: public
+    tables:
+      - name: fact_prices
+      - name: dim_commodity
+      - name: dim_market
